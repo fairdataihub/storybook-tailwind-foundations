@@ -46,7 +46,7 @@
     "@storybook/addon-links": "^6.5.10",
     "@storybook/builder-vite": "^0.2.2",
     "@storybook/testing-library": "^0.0.13",
-    "@storybook/vue3": "^6.5.10",
+    "@storybook/vue3": "^11.0.5",
     "@types/node": "^16.11.56",
     "@vitejs/plugin-vue": "^3.0.1",
     "@vue/eslint-config-prettier": "^7.0.0",
